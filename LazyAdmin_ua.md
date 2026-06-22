@@ -213,11 +213,12 @@ DOWNLOADED: 41508 - FOUND: 20
 ```
 
 ## 4. Перші результати:
+---
+Nikto та GoBuster видали однакові результати, а саме:
 
-Nikto and Go Buster gave me the same results, which were:
-•	A WordPress installation at /wordpress
-•	phpinfo() available at /info.php
-•	a phpMyAdmin installation
+* Встановлений WordPress за шляхом `/wordpress`
+* Доступна функція `phpinfo()` за шляхом `/info.php`
+* Встановлений веб-інтерфейс `phpMyAdmin`
 
 ## 5. Дослідження WordPress
 
